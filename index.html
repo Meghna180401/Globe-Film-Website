@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Globe Pictures | Home</title>
+    <meta
+      name="description"
+      content="Home page for What Is It? by Globe Pictures"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="home">
+    <div class="page-wrap">
+      <header class="topbar reveal">
+        <a class="brand" href="index.html">GLOBE PICTURES</a>
+        <nav class="topnav" aria-label="Primary">
+          <a data-page-target="about" href="about.html">About</a>
+          <a data-page-target="cast" href="cast.html">Cast</a>
+          <a data-page-target="bts" href="bts.html">BTS</a>
+          <a data-page-target="support" href="support.html">Support</a>
+        </nav>
+      </header>
+
+      <main class="site-main" aria-live="polite">
+        <section class="hero hero--home reveal">
+          <img id="heroImage" src="" alt="Film still" class="hero__image" />
+          <div class="hero__overlay"></div>
+          <a href="about.html" class="hero__hint">OPEN ABOUT</a>
+        </section>
+
+        <section class="content-section section-divider section-divider--top reveal">
+          <h1 class="title-accent" id="filmTitle">What Is It?</h1>
+          <p class="copy" id="introCopy"></p>
+          <div class="button-row" id="actionButtons"></div>
+        </section>
+
+        <section class="content-section section-divider reveal">
+          <h2 class="section-title">COMING SOON</h2>
+          <div class="slider" id="posterSlider" aria-label="Poster slider">
+            <button class="slider__btn" id="posterPrev" aria-label="Previous slide">‹</button>
+            <div class="slider__viewport">
+              <div class="slider__track" id="posterTrack"></div>
+            </div>
+            <button class="slider__btn" id="posterNext" aria-label="Next slide">›</button>
+          </div>
+          <div class="slider__dots" id="posterDots"></div>
+        </section>
+
+        <section class="content-section section-divider logo-section reveal">
+          <img id="logoImage" src="" alt="Globe Pictures" class="logo" />
+        </section>
+
+        <section class="content-section section-divider reveal">
+          <p class="copy" id="longDescription"></p>
+        </section>
+
+        <footer class="site-footer" id="footerHome"></footer>
+      </main>
+    </div>
+
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>
